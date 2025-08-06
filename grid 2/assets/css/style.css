@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    height: 100vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns:1fr 3fr 4fr;
+  }
+
+
+.left{
+    height: auto;
+    border-right: 5px red solid;
+    padding: 40px;
+    box-sizing: border-box;
+   
+}
+.left p{
+    padding: 60px;
+    box-sizing: border-box;
+}
+
+.left h1{
+    padding-left: 4rem;
+    box-sizing: border-box;
+    color: red;
+}
+.pic{
+    height: 100vh;
+    width: 100%;
+    background-image: url(../media/t600x362.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+
+}
+.pic-in{
+    padding: 5rem;
+    box-sizing: border-box;
+}
+.right h1{
+    font-size: 4rem;
+    color: white;
+
+}
+.right h6{
+    font-size: 0.7rem;
+    color: white;
+}
+.parent{
+    display: grid;
+    grid-template-columns: 3fr 2fr 1fr;
+    gap: 1rem;
+    padding: 2rem;
+   
+
+}
+.kid2{
+    padding: 2rem;
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+
+}
+.kid1 h4{
+    background-color: grey;
+    color: white;
+}
